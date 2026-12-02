@@ -1,0 +1,20 @@
+{
+  "name": "decouple",
+  "package": "python-decouple",
+  "version": "1.0.0",
+  "title": "مكتبة decouple — إدارة إعدادات التطبيق للغة APL",
+  "description": "إدارة إعدادات التطبيق. كلمات عربية للغة APL تلف حزمة decouple.",
+  "entry": "decouple_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-decouple"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "decouple"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-decouple"
+}
